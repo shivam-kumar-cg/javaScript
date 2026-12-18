@@ -936,7 +936,7 @@ console.log(analyzeStudent("Priya", 85, 75, 95));
 //         total = total + i;
 //     }
 
-//     console.log(total)
+//     console.log(total);
 // }
 
 // calculate();
