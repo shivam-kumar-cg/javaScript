@@ -460,7 +460,7 @@
 //         line += coefficient + " ";
 //         coefficient = coefficient * (i - j) / (j + 1);
 //     }
-//     console.log(line);
+//     console.log(line)
 // }
 
 
