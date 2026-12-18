@@ -405,7 +405,7 @@
 //   marks5 >= 35 ? "Pass" : "Fail");
 
 // //7
-// let n9 = -8;
+// let n9 = -8
 // console.log(n9 === 0 ? "Zero" :
 //   n9 > 0 ? (n9 % 2 === 0 ? "Positive Even" : "Positive Odd") :
 //   (n9 % 2 === 0 ? "Negative Even" : "Negative Odd"));
