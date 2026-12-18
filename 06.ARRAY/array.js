@@ -1192,7 +1192,7 @@
 
 // var numberString = numbers13.toString();
 
-// console.log(numberString);
+// console.log(numberString)
 
 // //68
 // var subjects3 = ["Maths", "English", "Science"];
